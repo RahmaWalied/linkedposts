@@ -9,6 +9,7 @@ import { AuthContext } from "../../../context/AuthContextProvider";
 export default function Profile() {
   const { token } = useContext(AuthContext);
   const [profile, setProfile] = useState(null);
+  console.log(profile)
   const [loading, setLoading] = useState(true);
 
   // Modal لتكبير الصورة
